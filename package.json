@@ -1,0 +1,13 @@
+{
+  "name": "shelfsync",
+  "version": "1.0.0",
+  "description": "A lightweight JavaScript utility for parsing, grouping, filtering, and exporting library catalog entries.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["catalog", "parser", "library", "csv", "json"],
+  "author": "",
+  "license": "MIT"
+}
